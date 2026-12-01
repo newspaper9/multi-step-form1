@@ -316,7 +316,7 @@ export const RegisterForm = () => {
   useEffect(() => {
     const draft = loadDraft();
     if (draft) {
-      const { profileImage, ...rest } = draft.values ?? {};
+      const { ...rest } = draft.values ?? {};
       reset({ ...defaults, ...rest });
       setStep(draft.step);
     }
